@@ -1,0 +1,7 @@
+interface:
+  display_name: "高途初中数学讲义转课件"
+  short_description: "对齐参考PPT生成可编辑初中数学课件"
+  default_prompt: "Use $gt-junior-math-handout-to-ppt to convert a junior math handout into an editable PPT aligned to the reference deck."
+policy:
+  allow_implicit_invocation: true
+

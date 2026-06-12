@@ -1,0 +1,7 @@
+interface:
+  display_name: "高途高中数学讲义转课件"
+  short_description: "将高中数学讲义转为可编辑公式课件"
+  default_prompt: "Use $gt-high-school-math-handout-to-ppt to convert a high-school math handout into editable PPT slides with formulas, replacing reference screenshot pages with text."
+policy:
+  allow_implicit_invocation: true
+
